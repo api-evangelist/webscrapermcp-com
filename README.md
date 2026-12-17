@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Web Scraper MCP is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://webscrapermcp.com/?ref=apisio
+Web Scraper MCP provides a web scraping API and MCP server that converts any public web page into clean Markdown, extracting the title, description, and links. It supports AI agents such as Claude, ChatGPT, and VS Code extensions, offering 1,000 free credits per month with pay‑as‑you‑go pricing thereafter. The service operates without requiring a browser, handling pages that load without sign‑in, and returns structured text suitable for downstream AI applications.
+
+**Areas:** Company · WebScraping · API · MCP · AI
+
+## Web Scraper MCP on APIs.io
+
+Everything profiled for Web Scraper MCP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/webscrapermcp-com/](https://apis.io/providers/webscrapermcp-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Web Scraper MCP Feedback API](https://apis.io/apis/webscrapermcp-com/webscrapermcp-com-feedback-api/) — Feedback: Report problems or ask for new data.
+- [Web Scraper MCP Web API](https://apis.io/apis/webscrapermcp-com/webscrapermcp-com-web-api/) — Web: The open web: search it, read any public page as text, and list the links on a site.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Web Scraper MCP Agentic Access](https://apis.io/agentic-access/webscrapermcp-com/webscrapermcp-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Webscrapermcp Com Context](https://apis.io/jsonld/webscrapermcp-com/webscrapermcp-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Web Scraper MCP API Rules](https://apis.io/rules/webscrapermcp-com/webscrapermcp-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Web Scraper MCP Authentication](https://apis.io/security/webscrapermcp-com/webscrapermcp-com-authentication/)
+- [Web Scraper MCP Domain Security](https://apis.io/security/webscrapermcp-com/webscrapermcp-com-domain-security/)
+- [Web Scraper MCP Vulnerability Disclosure](https://apis.io/security/webscrapermcp-com/webscrapermcp-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Web Scraper MCP Plans Pricing](https://apis.io/plans/webscrapermcp-com/webscrapermcp-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://webscrapermcp.com/?ref=apisio)
+- [Documentation](https://webscrapermcp.com/docs)
+- [Getting started](https://webscrapermcp.com/connect)
+- [API reference](https://webscrapermcp.com/openapi.json)
+- [Pricing](https://webscrapermcp.com/pricing)
+- [Blog](https://webscrapermcp.com/blog)
+- [Terms of service](https://webscrapermcp.com/terms)
+- [Privacy policy](https://webscrapermcp.com/privacy)
+- [Status](https://webscrapermcp.com/status)
+
+## API Evangelist rating
+
+**Kin Score 58.0** — strong · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 59.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 59.1 |
+
+**Agent readiness 54.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/webscrapermcp-com/](https://apis.io/providers/webscrapermcp-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Web Scraper MCP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/webscrapermcp-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
